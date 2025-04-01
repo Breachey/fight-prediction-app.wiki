@@ -8,7 +8,10 @@
 * Profile Pics / Avatar
 * Stats
 
-3. Improved Leaderboards
+**3. Leaderboards Rework**
+* Update stats immediately when fighter is selected (right now the leaderboard only uploads on reload)
+* More stats
+
 4. Improved Admin Section
 
 **5. Point System**

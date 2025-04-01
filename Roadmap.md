@@ -4,7 +4,7 @@
 * New logo effects
 * Splash Screen
 
-** 2. User Update**
+**2. User Update**
 * Profile Pics / Avatar
 * Stats
 

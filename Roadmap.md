@@ -1,5 +1,5 @@
-# To Do:
-## 1. Modernize UI
+## To Do:
+**1. Modernize UI**
 * New Logo
 * New logo effects
 * Splash Screen
@@ -10,7 +10,7 @@
 
 
 
-Done:
+## Done:
 1. Users
 2. Fights
 3. Events

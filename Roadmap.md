@@ -2,7 +2,9 @@
 
 **1. User Update**
 * Profile Pics / Avatar
+* Profile Page
 * Stats
+* Login Pin perhaps
 
 **2. Leaderboards Rework**
 * Update stats immediately when fighter is selected (right now the leaderboard only uploads on reload)

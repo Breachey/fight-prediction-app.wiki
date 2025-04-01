@@ -9,6 +9,8 @@
 * More stats
 
 **3. Improved Admin Section**
+* Mark a fight as not complete and remove chosen winner status
+* Change fighter information
 
 **4. Point System**
 * Introduce point system where every user starts with 100 points that can be bet on fights. You can bet 10 points per fight. Basically fake gambling.

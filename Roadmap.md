@@ -1,5 +1,9 @@
-To Do:
-1. Modernize UI
+# To Do:
+## 1. Modernize UI
+* New Logo
+* New logo effects
+* Splash Screen
+
 2. User Profile Pics
 3. Improved Leaderboards
 4. Improved Admin Section

@@ -12,7 +12,7 @@
 * Update stats immediately when fighter is selected (right now the leaderboard only uploads on reload)
 * More stats
 
-4. Improved Admin Section
+**4. Improved Admin Section**
 
 **5. Point System**
 * Introduce point system where every user starts with 100 points that can be bet on fights. Basically fake gambling.

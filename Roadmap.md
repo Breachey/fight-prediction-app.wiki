@@ -4,9 +4,15 @@
 * New logo effects
 * Splash Screen
 
-2. User Profile Pics
+** 2. User Update**
+* Profile Pics / Avatar
+* Stats
+
 3. Improved Leaderboards
 4. Improved Admin Section
+
+**5. Point System**
+* Introduce point system where every user starts with 100 points that can be bet on fights. Basically fake gambling.
 
 
 

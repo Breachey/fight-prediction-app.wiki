@@ -17,6 +17,9 @@
 **4. Point System**
 * Introduce point system where every user starts with 100 points that can be bet on fights. You can bet 10 points per fight. Basically fake gambling.
 
+**5. Side Bets**
+* Add the ability to choose round, finish method, etc. to fights to earn additional points
+
 
 
 ## Done:
